@@ -24,6 +24,8 @@ jobs:
         device:
           # Exynos 7885
           - a10
+          # Exynos 9820
+          - s10
           # Exynos 990
           - s20
 
